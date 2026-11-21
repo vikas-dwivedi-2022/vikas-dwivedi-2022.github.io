@@ -107,7 +107,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
 /* Compact, expandable research cards: three columns and two rows on desktop. */
 .research-themes {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin-top: 28px;
 }
@@ -217,31 +217,20 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
     </article>
     <article class="research-theme" aria-labelledby="theme-3-heading">
       <span class="theme-index" aria-hidden="true">03 / RESEARCH AREA</span>
-      <h3 id="theme-3-heading">Interpretable neural representations</h3>
-      <p class="theme-preview">Investigation of interpretable neural basis functions that adapt to the physics of parametric PDEs.</p>
+      <h3 id="theme-3-heading">Interpretable and compact neural representations</h3>
+      <p class="theme-preview">Developing interpretable, physics-adaptive neural basis functions and compact kernel representations for accurate PDE solutions.</p>
       <details class="theme-details">
         <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
         <div class="theme-full">
-          <p>Understanding how neural networks represent PDE solutions is an important research direction. <strong>Meta-SPINN</strong> was developed as a physics-informed meta-learning framework that learns how the underlying basis representation changes with the physical parameters of a PDE. Unlike conventional neural representations with largely implicit internal features, Meta-SPINN employs interpretable radial basis functions whose centers, scales, orientations, and coefficients adapt to the governing physics. This allows the learned representations to reveal meaningful solution structures, including transport trajectories, diffusion patterns, and shock fronts, while enabling predictions across families of parametric PDEs.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1088/2632-2153/ae94e2" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), Meta-SPINN</a>.</p>
+          <p>Understanding how neural networks represent PDE solutions, and how much representational complexity is needed, are closely related research directions. <strong>Meta-SPINN</strong> is a physics-informed meta-learning framework that learns how the underlying basis representation changes with the physical parameters of a PDE. It uses interpretable radial basis functions whose centers, scales, orientations, and coefficients adapt to the governing physics, revealing meaningful structures such as transport trajectories, diffusion patterns, and shock fronts while enabling predictions across families of parametric PDEs.</p>
+          <p>Complementing this work, <strong>Kernel-Adaptive Physics-Informed Learning Machines (KAPI-LMs)</strong> organize a large dictionary of radial basis functions using a smaller set of shared geometric parameters while retaining independent expansion coefficients. This framework introduces compressed variants of SPINN and PIELM, reducing geometric complexity without necessarily reducing the number of physical basis functions. Together, these approaches explore how adaptive, interpretable, and compact neural representations can capture physical structure while balancing approximation accuracy and model complexity.</p>
+          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1088/2632-2153/ae94e2" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), Meta-SPINN</a>; <a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), KAPI-LM</a>.</p>
         </div>
       </details>
     </article>
     <article class="research-theme" aria-labelledby="theme-4-heading">
       <span class="theme-index" aria-hidden="true">04 / RESEARCH AREA</span>
-      <h3 id="theme-4-heading">Compact neural representations</h3>
-      <p class="theme-preview">Reduction of geometric complexity in physics-informed models while maintaining approximation accuracy.</p>
-      <details class="theme-details">
-        <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
-        <div class="theme-full">
-          <p>A central question in physics-informed learning is how much representational complexity is actually required to approximate a PDE solution accurately. To investigate this, <strong>Kernel-Adaptive Physics-Informed Learning Machines (KAPI-LMs)</strong> were developed, which organize a large dictionary of radial basis functions using a smaller set of shared geometric parameters while retaining independent expansion coefficients. This framework introduces compressed variants of SPINN and PIELM, enabling substantial reductions in geometric complexity without necessarily reducing the number of physical basis functions. By controlling geometric sharing and adapting local resolution where necessary, KAPI-LMs provide a systematic approach to studying the relationship between representation complexity, approximation accuracy, and underlying physical structure.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), KAPI-LM</a>.</p>
-        </div>
-      </details>
-    </article>
-    <article class="research-theme" aria-labelledby="theme-5-heading">
-      <span class="theme-index" aria-hidden="true">05 / RESEARCH AREA</span>
-      <h3 id="theme-5-heading">Physics-informed computer vision</h3>
+      <h3 id="theme-4-heading">Physics-informed computer vision</h3>
       <p class="theme-preview">Development of label-free, physics-informed methods for medical image segmentation.</p>
       <details class="theme-details">
         <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
@@ -251,7 +240,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
         </div>
       </details>
     </article>
-    <div class="research-theme research-placeholder" aria-hidden="true"></div>
   </div>
 </section>
 <section aria-labelledby="publications-heading" class="content-section" id="publications"><p class="section-label">03 / Publications</p><h2 id="publications-heading">Publications</h2>
