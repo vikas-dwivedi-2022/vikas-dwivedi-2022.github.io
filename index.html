@@ -1,255 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#ffffff" name="theme-color"/>
-<meta content="Dr. Vikas Dwivedi — Academic homepage, journal publications, conference and workshop papers in scientific machine learning and physics-informed AI." name="description"/>
-<meta content="website" property="og:type"/>
-<meta content="Dr. Vikas Dwivedi | Research and Publications" property="og:title"/>
-<meta content="Research interests, journal articles, conference papers, and workshop papers." property="og:description"/>
-<meta content="https://vikas-dwivedi-2022.github.io/profile.jpg" property="og:image"/>
-<title>Dr. Vikas Dwivedi | Research and Publications</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vikas Dwivedi, postdoctoral researcher at CREATIS, INSA Lyon. Research and publications in scientific machine learning and physics-informed learning.">
+<title>Vikas Dwivedi | Academic homepage</title>
 <style>
-/* Academic redesign inspired by the clean, publication-first style of Odyssée Merveille's site.
-   Original stylesheet; no external libraries or remote fonts required. */
-:root { --ink:#25394a; --head:#1d3244; --muted:#677780; --blue:#376f8d; --accent:#3d859d; --line:#dce4e8; --bg:#fff; --pale:#f6fafb; --maxw:1100px; }
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;color:var(--ink);background:var(--bg);font-family:Inter,Segoe UI,Helvetica Neue,Arial,sans-serif;font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#154c6c}
-a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4px;border-radius:3px}
-.skip-link{position:absolute;left:-999px;top:0;padding:10px 18px;background:#fff;z-index:20}.skip-link:focus{left:10px;top:10px}
-.site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:2}
-.header-inner{max-width:var(--maxw);margin:0 auto;padding:0 26px;min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.site-name{display:inline-flex;align-items:center;gap:11px;white-space:nowrap;text-decoration:none;color:var(--head);font-family:Georgia,Times New Roman,serif;font-size:23px;font-weight:bold;letter-spacing:-.5px}
-.name-mark{display:flex;align-items:center;justify-content:center;font:700 12px/1 Segoe UI,Arial,sans-serif;letter-spacing:.8px;color:white;background:var(--blue);width:33px;height:33px;border-radius:50%}
-.site-nav{display:flex;align-items:center;gap:34px;font-size:14px;font-weight:600}
-.site-nav a{color:var(--muted);text-decoration:none;padding:8px 0;white-space:nowrap}
-.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--blue)}.site-nav a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent)}.site-nav .nav-cv{color:var(--blue)}
-.page-container{max-width:var(--maxw);margin:0 auto;padding:0 26px 100px}
-.home-hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,.83fr);align-items:center;gap:76px;padding:90px 0 89px;border-bottom:1px solid var(--line)}
-.eyebrow,.section-label{text-transform:uppercase;letter-spacing:.16em;font-size:11px;line-height:1.5;font-weight:750;color:var(--accent)}
-.eyebrow{margin:0 0 20px}.hero-copy h1,.page-intro h1{font-family:Georgia,Times New Roman,serif;color:var(--head);font-weight:500;letter-spacing:-1.7px;margin:0}
-.hero-copy h1{font-size:clamp(50px,6.2vw,78px);line-height:1.05}.hero-copy h1 span{color:var(--blue)}
-.hero-role{font-size:13px;color:var(--muted);letter-spacing:.01em;font-weight:650;margin:24px 0 11px}.separator{margin:0 9px;color:#a7b7be}
-.hero-lead{font-family:Georgia,Times New Roman,serif;font-size:clamp(19px,2.2vw,25px);line-height:1.52;margin:0;max-width:670px}
-.inline-links{display:flex;flex-wrap:wrap;gap:25px;margin-top:30px;font-size:13px;font-weight:700}.inline-links a{text-decoration:none}
-.primary-link{color:#fff!important;display:inline-block;padding:10px 17px;background:var(--blue);border:1px solid var(--blue);border-radius:3px;text-decoration:none!important;font-size:13px;font-weight:750}.primary-link:hover{background:#1f5672}
-.portrait-frame{width:100%;max-width:305px;justify-self:end}.portrait-frame img{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center;background:var(--pale);border-radius:2px}.portrait-caption{padding-top:15px;border-bottom:1px solid var(--line);padding-bottom:12px;font-family:Georgia,Times New Roman,serif;font-size:18px}.portrait-caption span{display:block;font:12px/1.7 Segoe UI,Arial,sans-serif;color:var(--muted)}
-.content-layout{display:grid;grid-template-columns:minmax(0,1fr) 258px;gap:83px}.main-column{min-width:0}.content-section{padding:54px 0 58px;border-bottom:1px solid var(--line)}.content-section:last-child{border-bottom:0}
-.section-label{margin:0 0 14px}.content-section h2{font:500 clamp(27px,3vw,35px)/1.22 Georgia,Times New Roman,serif;letter-spacing:-.65px;color:var(--head);margin:0 0 27px}.content-section p{margin:0 0 16px}.content-section p:last-child{margin-bottom:0}
-.sidebar{padding-top:56px}.side-module{margin-bottom:34px;padding-top:22px;border-top:2px solid var(--line)}.side-module h3{margin:0 0 14px;font:700 11px/1.6 Segoe UI,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}.side-module p{font-size:13px;line-height:1.85;margin:0;color:var(--muted)}.side-module p strong{color:var(--head)}
-.keyword-list{display:flex;flex-wrap:wrap;gap:8px}.keyword-list span{border:1px solid var(--line);background:var(--pale);border-radius:3px;color:#526b78;font-size:11px;font-weight:650;padding:4px 8px}
-.side-links{margin:0;padding:0;list-style:none}.side-links li{border-bottom:1px solid var(--line)}.side-links a{display:flex;justify-content:space-between;gap:6px;padding:10px 0;font-size:13px;font-weight:650;text-decoration:none}.side-links span{color:var(--muted)}.sidebar-note{margin-top:50px;color:var(--muted);font-size:13px;line-height:1.9}.accent-rule{display:block;width:35px;border-top:3px solid var(--accent)}
-.interest-list{margin-top:15px}.interest-row{display:grid;grid-template-columns:38px 1fr 18px;gap:13px;align-items:center;border-top:1px solid var(--line);padding:20px 0;text-decoration:none}.interest-row:last-child{border-bottom:1px solid var(--line)}.interest-row strong{display:block;color:var(--head);font-family:Georgia,Times New Roman,serif;font-size:19px;font-weight:500}.interest-row:hover strong{color:var(--blue)}.interest-row small{display:block;color:var(--muted);font-size:12px;line-height:1.7;margin-top:3px}.interest-index,.row-arrow{font-size:13px;color:var(--accent)}
-.section-heading-row{display:flex;justify-content:space-between;gap:15px;align-items:center}.section-heading-row h2{margin-bottom:25px}.text-action,.section-outro a{font-size:13px;font-weight:750;text-decoration:none;white-space:nowrap}.section-outro{padding-top:15px}
-.pub-list{list-style:none;padding:0;margin:0}.pub-entry{display:flex;gap:16px;border-top:1px solid var(--line);padding:19px 0 18px}.pub-list .pub-entry:last-child{border-bottom:1px solid var(--line)}.pub-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:5px}.pub-year{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.07em}.pub-category{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.pub-title{font-weight:680;color:var(--head);line-height:1.55;font-size:15px;margin:0 0 4px!important}.pub-citation{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 7px!important}.middot{padding:0 2px;color:#a7b5bb}.pub-actions{display:flex;align-items:center;flex-wrap:wrap;gap:15px;margin-top:7px}.pub-actions>a{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;text-decoration:none}.pub-number{font:500 21px/1.2 Georgia,Times New Roman,serif;color:#b2c4cc;width:33px;flex-shrink:0}.pub-body{min-width:0;flex:1}.compact .pub-entry{padding:17px 0}.compact .pub-title{font-size:14px}.compact .pub-citation{font-size:12px}.compact .pub-actions{margin-top:5px}
-.bibtex{display:inline-block;position:relative;font-size:11px;color:var(--blue)}.bibtex summary{cursor:pointer;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.bibtex summary:hover{color:var(--head)}.bibtex pre{padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;background:var(--pale);border:1px solid var(--line);font:11px/1.65 ui-monospace,Consolas,monospace;color:var(--head);margin:10px 0}.bibtex[open]{width:100%}.bibtex[open] summary{display:inline-block}
-.interior-page .page-intro{max-width:830px;padding:70px 0 65px;border-bottom:1px solid var(--line)}.page-intro h1{font-size:clamp(42px,5.3vw,65px);line-height:1.15;margin-bottom:20px}.page-intro>p:last-of-type{font:19px/1.7 Georgia,Times New Roman,serif;color:#566a76;max-width:720px;margin:0}.pub-intro-links{margin-top:23px}.count-label{font-size:12px;color:var(--muted);margin-top:2px;white-space:nowrap}.publication-note{padding:25px 0 10px;font-size:13px;line-height:1.8;color:var(--muted)}
-.topic{scroll-margin-top:70px}.muted-small{color:var(--muted);font-size:13px}.topic .pub-list{margin-top:26px}.demo-figure{max-width:570px;margin:24px 0 30px;padding:0}.demo-figure video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#132631;border:1px solid var(--line);border-radius:3px}.demo-figure figcaption{font-size:12px;color:var(--muted);margin-top:8px}.sticky-panel{position:sticky;top:28px}
-.site-footer{margin-top:20px;background:var(--pale);border-top:1px solid var(--line)}.footer-inner{max-width:var(--maxw);padding:48px 26px 38px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px}.footer-inner h3{font-family:Georgia,Times New Roman,serif;color:var(--head);font-size:16px;font-weight:600;margin:0 0 12px}.footer-inner p{font-size:12px;line-height:2;margin:0;color:var(--muted)}.footer-inner a{text-decoration:none}.footer-bottom{max-width:var(--maxw);margin:0 auto;padding:17px 26px 21px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}.footer-bottom span{margin:0 6px}
-@media(max-width:850px){.home-hero{gap:40px}.content-layout{gap:42px;grid-template-columns:minmax(0,1fr) 220px}.site-nav{gap:20px}}
-@media(max-width:650px){.header-inner{padding:17px 20px 13px;display:block;min-height:0}.site-name{font-size:22px}.site-nav{gap:22px;margin-top:10px;flex-wrap:wrap;font-size:12px}.page-container{padding:0 20px 65px}.home-hero{grid-template-columns:1fr;padding:48px 0 47px;gap:34px}.hero-copy h1{font-size:54px}.portrait-frame{justify-self:start;max-width:240px}.content-layout{display:block}.sidebar{padding-top:2px}.content-section{padding:40px 0}.interior-page .page-intro{padding:50px 0}.section-heading-row{align-items:flex-start}.section-heading-row h2{margin-bottom:24px}.footer-inner{padding:37px 20px 30px;grid-template-columns:1fr 1fr;gap:25px}.footer-bottom{padding:16px 20px}.sidebar-note{display:none}}
-@media(max-width:420px){.site-nav{gap:14px}.hero-copy h1{font-size:46px}.hero-lead{font-size:20px}.inline-links{gap:14px}.section-heading-row{display:block}.count-label{display:inline-block;margin:0 0 20px}.footer-inner{grid-template-columns:1fr}.pub-entry{gap:9px}.pub-number{width:26px}.interest-row{grid-template-columns:30px 1fr 14px;gap:10px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.site-header,.site-footer,.sidebar,.pub-actions,.inline-links{display:none!important}.page-container{max-width:none}.content-layout{display:block}.content-section{break-inside:avoid}.pub-entry{break-inside:avoid}.home-hero{padding:20px 0}.portrait-frame{max-width:160px}a{color:inherit;text-decoration:none}}
-
-
-/* Small enhancements for the all-publications single-file edition */
-.pub-title a{color:var(--head);text-decoration:none}
-.pub-title a:hover{color:var(--blue);text-decoration:underline}
-.publication-group{scroll-margin-top:20px}
-.publication-group .section-heading-row h2{margin-bottom:8px}
-.group-explainer{font-size:13px;color:var(--muted);margin:0 0 20px!important}
-.section-heading-row .count-label{margin:0 0 5px}
-.pub-citation em{font-style:italic}
-.publication-nav{display:flex;gap:14px 22px;flex-wrap:wrap;border:1px solid var(--line);border-radius:3px;background:var(--pale);padding:18px 20px;margin:23px 0 8px;font-size:13px;font-weight:650}
-.publication-nav a{text-decoration:none}
-.pub-list.numbered .pub-entry{padding:17px 0}
-.pub-body p{max-width:100%}
-.publication-note{margin:0 0 8px}
-.scholar-updated{font-size:12px;color:var(--muted);margin-top:8px}
-.portrait-frame img{aspect-ratio:4 / 4.5}
-.bibtex summary{list-style:revert}
-.muted-note{font-size:13px;color:var(--muted)}
-.site-footer .counter-icon{display:block;margin-top:14px;height:20px;width:auto;max-width:180px}
-@media (max-width:650px){.publication-nav{padding:12px 14px;gap:9px 15px}.pub-list.numbered .pub-entry{padding:14px 0}}
-
-  
-/* Compact academic bibliography: separate journal, conference and workshop sections. */
-#publications { padding-bottom: 10px; border-bottom: 0; }
-#publications h2 { margin-bottom: 0; }
-.publication-group { padding-top: 30px; padding-bottom: 42px; }
-.publication-group .section-heading-row { display: block; }
-.publication-group .section-heading-row h2 { font-size: clamp(24px, 2.7vw, 31px); margin: 0 0 15px; }
-.pub-list.numbered { list-style: decimal; padding-left: 28px; margin: 0; }
-.pub-list.numbered .pub-entry {
-  display: list-item; padding: 12px 0 16px 6px; border-top: 0; border-bottom: 0;
-  list-style-position: outside; font-size: 15px;
-}
-.pub-list.numbered .pub-entry::marker { color: #55718a; font-size: 15px; }
-.pub-list.numbered .pub-entry:last-child { border-bottom: 0; }
-.citation-line { font-size: 14.5px; line-height: 1.8; margin: 0 0 4px !important; color: var(--ink); }
-.citation-line a { color: var(--head); text-decoration: none; }
-.citation-line a:hover { color: var(--blue); text-decoration: underline; }
-.citation-line strong { font-weight: 740; }
-.citation-venue em { font-style: italic; }
-.pub-actions { margin: 4px 0 0; gap: 18px; }
-.pub-actions>a { font-size: 11px; }
-.bibtex pre { max-width: 680px; }
-@media(max-width:650px) {
-  .pub-list.numbered { padding-left: 21px; }
-  .pub-list.numbered .pub-entry { padding: 9px 0 14px 4px; }
-  .citation-line { font-size: 14px; }
-}
-
-/* Compact, expandable research cards: three columns and two rows on desktop. */
-.research-themes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 28px;
-}
-.research-theme {
-  min-width: 0;
-  min-height: 254px;
-  display: flex;
-  flex-direction: column;
-  padding: 22px 18px 18px;
-  background: var(--pale);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  transition: border-color .18s ease, box-shadow .18s ease;
-}
-.research-theme:has(.theme-details[open]) { border-color: #9ec0d0; box-shadow: 0 5px 22px rgba(31, 70, 91, .08); }
-.theme-index { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .11em; }
-.research-theme h3 {
-  font: 500 18px/1.34 Georgia, 'Times New Roman', serif;
-  color: var(--head);
-  letter-spacing: -.2px;
-  margin: 14px 0 11px;
-}
-.research-theme .theme-preview { font-size: 12.5px; line-height: 1.65; color: #536a78; margin: 0 0 15px; }
-.theme-details { margin-top: auto; }
-.theme-details summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  cursor: pointer;
-  color: var(--blue);
-  font-size: 12px;
-  font-weight: 750;
-  list-style: none;
-  padding: 4px 0;
-}
-.theme-details summary::-webkit-details-marker { display: none; }
-.theme-details summary::after { content: '↗'; font-size: 13px; margin-left: 3px; }
-.theme-details[open] summary::after { content: '↑'; }
-.theme-details summary:hover { color: #154c6c; text-decoration: underline; }
-.theme-details summary:focus-visible { outline: 3px solid #8fcbd6; outline-offset: 3px; }
-.theme-details .see-less, .theme-details[open] .see-more { display: none; }
-.theme-details[open] .see-less { display: inline; }
-.theme-full { padding-top: 12px; border-top: 1px solid var(--line); margin-top: 8px; }
-.research-theme .theme-full p { font-size: 12.5px; line-height: 1.75; margin: 0 0 12px; }
-.research-theme .theme-full .theme-references { font-size: 11.5px; color: var(--muted); margin-bottom: 0; }
-.theme-references span { font-weight: 700; color: var(--head); }
-.theme-references a { font-weight: 650; }
-.research-placeholder { background: #fff; border-style: dashed; opacity: .65; }
-@media (max-width: 1000px) { .research-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 650px) {
-  .research-themes { grid-template-columns: 1fr; gap: 12px; }
-  .research-theme { min-height: 0; padding: 20px; }
-  .research-theme h3 { font-size: 19px; }
-  .research-placeholder { display: none; }
-}
-@media (prefers-reduced-motion: reduce) { .research-theme { transition: none; } }
+:root {--ink:#353b40;--muted:#656c72;--link:#286c91;--line:#e4e6e8;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}h1,h2,h3{line-height:1.3;color:#30363b}h1{font-size:29px;margin:0 0 22px}h2{font-size:23px;margin:37px 0 14px;padding-bottom:7px;border-bottom:1px solid var(--line)}h3{font-size:18px;margin:25px 0 12px}p{margin:0 0 15px}ul,ol{padding-left:23px}li{margin:0 0 10px}.skip{position:absolute;left:-10000px}.skip:focus{left:12px;top:10px;background:white;padding:8px;z-index:10}
+header{border-bottom:1px solid var(--line)}.nav{max-width:var(--max);margin:auto;min-height:66px;display:flex;align-items:center;gap:32px;padding:12px 30px}.nav a{color:var(--muted);font-size:15px;white-space:nowrap}.nav .brand{font-weight:700;font-size:19px;color:var(--ink);margin-right:12px}.layout{max-width:var(--max);padding:40px 30px 60px;margin:auto;display:grid;grid-template-columns:215px minmax(0,820px);gap:55px;align-items:start}.profile{position:sticky;top:28px;font-size:14px;line-height:1.55}.portrait{width:160px;height:160px;position:relative;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;padding:5px;margin-bottom:14px;background:#fff;overflow:hidden}.portrait img{position:absolute;inset:5px;width:148px;height:148px;object-fit:cover;border-radius:50%}.portrait-placeholder{color:#8b9196;font-size:25px;font-weight:600}.profile h2{border:0;font-size:19px;margin:0 0 5px;padding:0}.profile .role{font-size:14px;color:var(--muted);margin:0 0 18px}.profile-list{padding:0;list-style:none;margin:0}.profile-list li{display:flex;align-items:baseline;gap:10px;margin:0 0 9px}.profile-list .icon{width:15px;flex-shrink:0;text-align:center;color:#747c82;font-size:13px}.profile-list a{color:var(--ink)}.profile-list a:hover{color:var(--link)}main{min-width:0}section{scroll-margin-top:15px}.research-list li{margin-bottom:17px;padding-left:4px}.research-list strong{font-weight:650}.papers{display:block;font-size:14px;margin-top:3px}.news-list li{margin-bottom:8px}.news-date{font-weight:600;color:var(--muted);font-size:14px}.pub-nav{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px;margin:12px 0 20px}.pub-group .group-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.group-head span{font-size:12px;color:var(--muted)}.pub-list{padding-left:25px;margin:0}.pub-entry{padding-left:3px;margin:0 0 16px}.citation-line{font-size:15px;margin-bottom:2px;line-height:1.6}.pub-actions{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;margin:2px 0 0;align-items:baseline}.bibtex summary{cursor:pointer;color:var(--link)}.bibtex[open]{width:100%}.bibtex pre{font:12px/1.55 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:#f6f7f8;border:1px solid var(--line);margin:5px 0}.preprint p{font-size:14px;margin-top:3px}.small{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);background:#f6f7f8;color:var(--muted);font-size:12px;padding:21px 30px}.foot{max-width:1140px;margin:auto}
+@media(max-width:850px){.layout{grid-template-columns:180px minmax(0,1fr);gap:30px;padding:30px 22px}.nav{gap:20px;padding:12px 22px}}@media(max-width:620px){.nav{flex-wrap:wrap;gap:8px 20px;padding:14px 20px;min-height:0}.nav .brand{width:100%;margin:0}.nav a{font-size:14px}.layout{display:block;padding:24px 20px 40px}.profile{position:static;display:grid;grid-template-columns:84px 1fr;gap:0 16px;margin-bottom:26px;padding-bottom:20px;border-bottom:1px solid var(--line)}.portrait{width:80px;height:80px;margin:0;grid-row:1/3}.portrait img{width:68px;height:68px}.profile .role{margin-bottom:6px}.profile-list{grid-column:2;display:flex;flex-wrap:wrap;gap:5px 13px}.profile-list li{margin:0;font-size:13px;gap:5px}.profile-list .icon{display:none}.profile-list .location,.profile-list .affiliation{width:100%}h1{font-size:26px}h2{font-size:21px}body{font-size:15px}.citation-line{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{header,footer,.pub-actions,.skip{display:none}.layout{display:block;padding:0}.profile{position:static;margin-bottom:20px}.pub-entry{break-inside:avoid}}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner">
-<a class="site-name" href="#home"><span aria-hidden="true" class="name-mark">VD</span> Vikas Dwivedi</a>
-<nav aria-label="Primary navigation" class="site-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#research-areas">Research</a><a href="#publications">Publications</a><a class="nav-cv" href="my_cv.pdf" rel="noopener" target="_blank">CV ↗</a></nav>
-</div></header>
-<main class="page-container" id="main">
-<section aria-labelledby="hero-heading" class="home-hero" id="home">
-<div class="hero-copy"><p class="eyebrow">Academic homepage</p><h1 id="hero-heading">Dr. Vikas<br/><span>Dwivedi</span></h1>
-<p class="hero-role">Postdoctoral Researcher <span class="separator">/</span> CREATIS, INSA Lyon</p>
-<p class="hero-lead">Scientific machine learning and physics-informed AI for computational science and biomedical imaging.</p>
-<div class="inline-links"><a class="primary-link" href="#publications">All publications <span aria-hidden="true">↓</span></a><a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar ↗</a></div>
-</div>
-<div class="portrait-frame"><img alt="Portrait of Dr. Vikas Dwivedi" src="profile.jpg"/><div class="portrait-caption">Vikas Dwivedi <span>CREATIS · INSA Lyon</span></div></div>
-</section>
-<div class="content-layout"><div class="main-column">
-<section aria-labelledby="about-heading" class="content-section" id="about"><p class="section-label">01 / About</p><h2 id="about-heading">About me</h2>
-<p>I am a Postdoctoral Researcher at <strong>CREATIS Biomedical Imaging Laboratory</strong>, INSA Lyon, France, working on scientific machine learning for forward and inverse PDE problems, with applications in computational fluid dynamics and medical imaging.</p>
-<p>I completed my <strong>M.Tech at IIT Delhi</strong> and <strong>Ph.D. at IIT Madras</strong> under the supervision of <a href="https://wsai.iitm.ac.in/faculty/balaji-srinivasan/" rel="noopener" target="_blank">Prof. Balaji Srinivasan</a>. My background includes over two years in industry as a Data Scientist at Vunet Systems and almost three years of postdoctoral research in India, the United States, and France.</p>
-<p>I received the <a href="https://www.youtube.com/watch?v=ogRn6TMlKgw&amp;t=1725s" rel="noopener" target="_blank">Best PhD Thesis Award in Data Science</a> from IIT Madras.</p>
-</section>
-<section id="research-areas" class="content-section research-areas" aria-labelledby="research-heading">
-  <p class="section-label">02 / Research</p>
-  <h2 id="research-heading">Research interests</h2>
-  <div class="research-themes">
-    <article class="research-theme" aria-labelledby="theme-1-heading">
-      <span class="theme-index" aria-hidden="true">01 / RESEARCH AREA</span>
-      <h3 id="theme-1-heading">Fast physics-informed PDE solvers</h3>
-      <p class="theme-preview">Development of fast, interpretable PDE solvers using shallow physics-informed learning machines and curriculum learning.</p>
-      <details class="theme-details">
-        <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
-        <div class="theme-full">
-          <p>Research focuses on developing computationally  alternatives to deep Physics-Informed Neural Networks (PINNs) for solving partial differential equations (PDEs). <strong>Physics-Informed Extreme Learning Machines (PIELMs)</strong> were introduced, which employ shallow neural networks and replace iterative gradient-based training with a linear least-squares solve for linear PDEs. More recently, this framework was extended to nonlinear PDEs through <strong>curriculum learning</strong>, progressively solving a sequence of linearized problems of increasing complexity. These methods provide efficient and interpretable approaches to scientific computing, with applications including Burgers’ equation, incompressible Navier–Stokes flows, and hemodynamics.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1016/j.neucom.2019.12.099" rel="noopener noreferrer" target="_blank">Dwivedi &amp; Srinivasan (2020)</a>; <a href="https://doi.org/10.1016/j.neucom.2025.130924" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2025)</a>.</p>
-        </div>
-      </details>
-    </article>
-    <article class="research-theme" aria-labelledby="theme-2-heading">
-      <span class="theme-index" aria-hidden="true">02 / RESEARCH AREA</span>
-      <h3 id="theme-2-heading">Sharp gradients and domain decomposition</h3>
-      <p class="theme-preview">Development of localized neural methods for resolving sharp gradients and boundary layers in PDE solutions.</p>
-      <details class="theme-details">
-        <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
-        <div class="theme-full">
-          <p>Standard PINNs often struggle with localized features such as sharp gradients, boundary layers, and heterogeneous solution structures. To address the representational burden of global neural networks, <strong>Distributed Learning Machines (DLMs)</strong> were developed, which partition the computational domain into smaller regions represented by localized neural networks coupled through physics-based interface constraints. Building on the broader idea of localized representations, <strong>Gated X-TFC</strong> was subsequently developed, which employs differentiable gating functions to adapt radial basis function widths near sharp gradients without introducing explicit interface penalties. This approach preserves exact boundary-condition enforcement while improving accuracy and computational efficiency for challenging boundary-layer problems.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1016/j.neucom.2020.09.006" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2021)</a>; <a href="https://doi.org/10.1016/j.neucom.2026.133090" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), Gated X-TFC</a>.</p>
-        </div>
-      </details>
-    </article>
-    <article class="research-theme" aria-labelledby="theme-3-heading">
-      <span class="theme-index" aria-hidden="true">03 / RESEARCH AREA</span>
-      <h3 id="theme-3-heading">Interpretable and compact neural representations</h3>
-      <p class="theme-preview">Developing interpretable, physics-adaptive neural basis functions and compact kernel representations for accurate PDE solutions.</p>
-      <details class="theme-details">
-        <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
-        <div class="theme-full">
-          <p>Understanding how neural networks represent PDE solutions, and how much representational complexity is needed, are closely related research directions. <strong>Meta-SPINN</strong> is a physics-informed meta-learning framework that learns how the underlying basis representation changes with the physical parameters of a PDE. It uses interpretable radial basis functions whose centers, scales, orientations, and coefficients adapt to the governing physics, revealing meaningful structures such as transport trajectories, diffusion patterns, and shock fronts while enabling predictions across families of parametric PDEs.</p>
-          <p>Complementing this work, <strong>Kernel-Adaptive Physics-Informed Learning Machines (KAPI-LMs)</strong> organize a large dictionary of radial basis functions using a smaller set of shared geometric parameters while retaining independent expansion coefficients. This framework introduces compressed variants of SPINN and PIELM, reducing geometric complexity without necessarily reducing the number of physical basis functions. Together, these approaches explore how adaptive, interpretable, and compact neural representations can capture physical structure while balancing approximation accuracy and model complexity.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1088/2632-2153/ae94e2" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), Meta-SPINN</a>; <a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2026), KAPI-LM</a>.</p>
-        </div>
-      </details>
-    </article>
-    <article class="research-theme" aria-labelledby="theme-4-heading">
-      <span class="theme-index" aria-hidden="true">04 / RESEARCH AREA</span>
-      <h3 id="theme-4-heading">Physics-informed computer vision</h3>
-      <p class="theme-preview">Development of label-free, physics-informed methods for medical image segmentation.</p>
-      <details class="theme-details">
-        <summary><span class="see-more">See more…</span><span class="see-less">See less</span></summary>
-        <div class="theme-full">
-          <p>Another research direction is the application of physics-informed learning to computer vision, particularly medical image segmentation. <strong>Physics-Informed Contour Selection (PICS)</strong> was developed, a label-free segmentation framework that combines classical active contour models with physics-informed optimization. By representing contours using cubic splines and directly minimizing energy-based loss functions, PICS provides an interpretable and computationally lightweight alternative to conventional deep segmentation networks. The framework supports shape-based physical constraints and has been demonstrated for three-dimensional cardiac image segmentation, including left-ventricular segmentation.</p>
-          <p class="theme-references"><span>Relevant papers:</span> <a href="https://doi.org/10.1038/s41598-024-57281-x" rel="noopener noreferrer" target="_blank">Dwivedi et al. (2024)</a>.</p>
-        </div>
-      </details>
-    </article>
-  </div>
-</section>
-<section aria-labelledby="publications-heading" class="content-section" id="publications"><p class="section-label">03 / Publications</p><h2 id="publications-heading">Publications</h2>
-</section>
-<section aria-labelledby="heading-journals" class="content-section publication-group" id="journals">
-<div class="section-heading-row"><div><h2 id="heading-journals">Journal articles</h2></div></div>
-<ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, B. Srinivasan, M. Sigovan, B. Sixou</span> (2026). <a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">KAPI-LM: Kernel-Adaptive Physics-Informed Learning Machines for PDEs</a>. <span class="citation-venue"><em>Neural Networks, 206, 109740</em>.</span></p><div class="pub-actions"><a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">DOI <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@article{dwivedi2026kapilm,
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="nav" aria-label="Main navigation"><a class="brand" href="#home">Vikas Dwivedi</a><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#awards">Awards</a><a href="my_cv.pdf">CV</a></nav></header>
+<div class="layout">
+<aside class="profile" aria-label="Profile">
+<div class="portrait"><span class="portrait-placeholder" aria-hidden="true">VD</span><img src="profile.jpg" alt="Vikas Dwivedi" onerror="this.hidden=true;this.style.display='none'"></div>
+<div><h2>Vikas Dwivedi</h2><p class="role">Postdoctoral Researcher</p></div>
+<ul class="profile-list">
+<li class="location"><span class="icon" aria-hidden="true">⌖</span>Lyon, France</li>
+<li class="affiliation"><span class="icon" aria-hidden="true">▥</span><a href="https://www.creatis.insa-lyon.fr/">CREATIS, INSA Lyon</a></li>
+<li><span class="icon" aria-hidden="true">✉</span><a href="mailto:vikas.dwivedi90@gmail.com">Email</a></li>
+<li><span class="icon" aria-hidden="true">▤</span><a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en">Google Scholar</a></li>
+<li><span class="icon" aria-hidden="true">⌘</span><a href="https://github.com/vikas-dwivedi-2022">GitHub</a></li>
+<li><span class="icon" aria-hidden="true">in</span><a href="https://www.linkedin.com/in/vikas-dwivedi-795606244/">LinkedIn</a></li>
+<li><span class="icon" aria-hidden="true">▧</span><a href="my_cv.pdf">Curriculum vitae</a></li>
+</ul></aside>
+<main id="main">
+<section id="home" aria-labelledby="home-title"><h1 id="home-title">About me</h1>
+<p>I am a postdoctoral researcher at <a href="https://www.creatis.insa-lyon.fr/">CREATIS</a>, INSA Lyon, France. My research focuses on scientific machine learning and physics-informed learning for forward and inverse problems involving partial differential equations (PDEs).</p>
+<p>I am interested in developing computationally efficient and mathematically interpretable methods, with applications to fluid mechanics and cardiovascular imaging.</p>
+<p>I obtained my PhD in Mechanical Engineering at <a href="https://www.iitm.ac.in/">IIT Madras</a> (2015–2021), under the supervision of <a href="https://wsai.iitm.ac.in/faculty/balaji-srinivasan/">Prof. Balaji Srinivasan</a>, and my Master's degree in Applied Mechanics at <a href="https://home.iitd.ac.in/">IIT Delhi</a> (2014). I worked as a Data Scientist at <a href="https://www.vunetsystems.com/">VuNet Systems</a> and as a postdoctoral researcher at IIT Madras and the University at Albany before joining CREATIS in 2024.</p>
+<p>I received the Best PhD Thesis in Data Sciences Award from IIT Madras in 2021.</p></section>
+<section id="research"><h2>Research</h2><ol class="research-list">
+<li><strong>Physics-Informed Extreme Learning Machines (PIELM).</strong> I developed PIELM in 2019, replacing iterative neural network training with linear least-squares estimation for linear PDEs. I subsequently extended this approach to nonlinear PDEs through curriculum learning and investigated continuum-feature kernel formulations.<span class="papers"><a href="https://doi.org/10.1016/j.neucom.2019.12.099">PIELM</a> · <a href="https://doi.org/10.1016/j.neucom.2025.130924">Curriculum PIELM</a> · <a href="https://arxiv.org/abs/2610.38644">CFKS</a></span></li>
+<li><strong>Domain-decomposed versions of PINNs.</strong> In July 2019, I introduced Distributed Physics-Informed Neural Networks (DPINNs), to the best of my knowledge the first domain-decomposed version of PINNs. I later investigated smooth domain decomposition through adaptive kernel widths in Gated X-TFC.<span class="papers"><a href="https://arxiv.org/abs/1907.08967">DPINN (2019)</a> · <a href="https://doi.org/10.1016/j.neucom.2020.09.006">DLM</a> · <a href="https://doi.org/10.1016/j.neucom.2026.133090">Gated X-TFC</a></span></li>
+<li><strong>Interpretable neural representations for operator learning.</strong> I investigate how the geometry and coefficients of radial basis functions can be adapted to physical problems. Meta-SPINN learns problem-dependent basis functions, while KAPI-LM reduces the number of independent geometrical parameters without removing basis functions.<span class="papers"><a href="https://doi.org/10.1088/2632-2153/ae94e2">Meta-SPINN</a> · <a href="https://doi.org/10.1016/j.neunet.2026.109740">KAPI-LM</a></span></li>
+<li><strong>Biomedical imaging and inverse problems.</strong> I develop physics-informed methods for cardiac MR image segmentation and haemodynamic reconstruction from sparse measurements. PICS combines cubic spline representations with active contour models and anatomical prior knowledge.<span class="papers"><a href="https://doi.org/10.1038/s41598-024-57281-x">PICS</a></span></li>
+</ol></section>
+<section id="news"><h2>Recent news</h2><ul class="news-list">
+<li><span class="news-date">2026:</span> Our paper on <a href="https://openreview.net/forum?id=YawuLoRMLz">residual-adaptive infinite-width RBF-PIELM</a> is a contribution to the NeurIPS 2026 Workshop on Machine Learning and the Physical Sciences.</li>
+<li><span class="news-date">2026:</span> Our <a href="https://arxiv.org/abs/2610.38644">CFKS preprint</a> on continuum-feature kernel solvers is available on arXiv.</li>
+<li><span class="news-date">2026:</span> <a href="https://doi.org/10.1016/j.neunet.2026.109740">KAPI-LM</a> is published online in <em>Neural Networks</em> (2027 volume).</li>
+<li><span class="news-date">2026:</span> Our paper on <a href="https://doi.org/10.1088/2632-2153/ae94e2">Meta-SPINN</a> is published in <em>Machine Learning: Science and Technology</em>.</li>
+<li><span class="news-date">2026:</span> Our paper on <a href="https://doi.org/10.1016/j.neucom.2026.133090">Gated X-TFC</a> is published in <em>Neurocomputing</em>.</li>
+</ul></section>
+<section id="publications"><h2>Publications</h2><p class="small">For citation information, see my <a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en">Google Scholar profile</a>.</p><nav class="pub-nav" aria-label="Publication categories"><a href="#journals">Journal articles</a><a href="#conferences">Conference papers</a><a href="#workshops">Workshop papers</a><a href="#preprints">Preprints</a></nav>
+<section aria-labelledby="journals-heading" class="pub-group" id="journals"><div class="group-head"><h3 id="journals-heading">Journal articles</h3><span>10 entries</span></div><ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, B. Srinivasan, M. Sigovan, B. Sixou</span> (2027; online 2026). <a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">KAPI-LM: Kernel-Adaptive Physics-Informed Learning Machines for PDEs</a>. <span class="citation-venue"><em>Neural Networks, 206, 109740</em>.</span></p><div class="pub-actions"><a href="https://doi.org/10.1016/j.neunet.2026.109740" rel="noopener noreferrer" target="_blank">DOI <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@article{dwivedi2026kapilm,
   title = {KAPI-LM: Kernel-Adaptive Physics-Informed Learning Machines for PDEs},
   author = {V. Dwivedi and B. Srinivasan and M. Sigovan and B. Sixou},
-  year = {2026},
+  year = {2027},
   note = {Neural Networks, 206, 109740},
   doi = {10.1016/j.neunet.2026.109740}
 }</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, M. Sigovan, B. Sixou</span> (2026). <a href="https://doi.org/10.1088/2632-2153/ae94e2" rel="noopener noreferrer" target="_blank">Meta-SPINN: Meta-learned basis adaptation for parametric PDEs</a>. <span class="citation-venue"><em>Machine Learning: Science and Technology, 7(4), 045060</em>.</span></p><div class="pub-actions"><a href="https://doi.org/10.1088/2632-2153/ae94e2" rel="noopener noreferrer" target="_blank">DOI <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@article{dwivedi2026metaspinn,
@@ -306,11 +108,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
   year = {2018},
   note = {International Journal of Advances in Engineering Sciences and Applied Mathematics},
   doi = {10.1007/s12572-018-0218-9}
-}</pre></details></div></li></ol>
-</section>
-<section aria-labelledby="heading-conferences" class="content-section publication-group" id="conferences">
-<div class="section-heading-row"><div><h2 id="heading-conferences">Conference papers</h2></div></div>
-<ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors">A. G. Srinivasan, <strong>V. Dwivedi</strong>, B. Srinivasan</span> (2025). <a href="https://doi.org/10.1145/3799830.3799865" rel="noopener noreferrer" target="_blank">Towards Sustainable Scientific Machine Learning: Fast and interpretable PDE Solvers via RBF-PIELM</a>. <span class="citation-venue"><em>Proceedings of the 13th ACM IKDD International Conference on Data Science (CODS ’25), pp. 376–386</em>.</span></p><div class="pub-actions"><a href="https://doi.org/10.1145/3799830.3799865" rel="noopener noreferrer" target="_blank">DOI <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{srinivasan2025towards,
+}</pre></details></div></li></ol></section>
+<section aria-labelledby="conferences-heading" class="pub-group" id="conferences"><div class="group-head"><h3 id="conferences-heading">Conference papers</h3><span>02 entries</span></div><ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors">A. G. Srinivasan, <strong>V. Dwivedi</strong>, B. Srinivasan</span> (2025). <a href="https://doi.org/10.1145/3799830.3799865" rel="noopener noreferrer" target="_blank">Towards Sustainable Scientific Machine Learning: Fast and interpretable PDE Solvers via RBF-PIELM</a>. <span class="citation-venue"><em>Proceedings of the 13th ACM IKDD International Conference on Data Science (CODS ’25), pp. 376–386</em>.</span></p><div class="pub-actions"><a href="https://doi.org/10.1145/3799830.3799865" rel="noopener noreferrer" target="_blank">DOI <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{srinivasan2025towards,
   title = {Towards Sustainable Scientific Machine Learning: Fast and interpretable PDE Solvers via RBF-PIELM},
   author = {A. G. Srinivasan and V. Dwivedi and B. Srinivasan},
   year = {2025},
@@ -322,11 +121,14 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
   year = {2024},
   note = {International Conference on Pattern Recognition, pp. 409–423},
   doi = {10.1007/978-3-031-78186-5_27}
-}</pre></details></div></li></ol>
-</section>
-<section aria-labelledby="heading-workshops" class="content-section publication-group" id="workshops">
-<div class="section-heading-row"><div><h2 id="heading-workshops">Workshop papers</h2></div></div>
-<ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors">A. Daniel, <strong>V. Dwivedi</strong>, B. Srinivasan</span> (2026). <a href="https://openreview.net/pdf?id=QWbki1SyWm" rel="noopener noreferrer" target="_blank">AB-PIELMs: Adaptive-basis physics-informed extreme learning machines for residual-driven domain decomposition</a>. <span class="citation-venue"><em>AI &amp; PDE: ICLR 2026 Workshop on AI and Partial Differential Equations</em>.</span></p><div class="pub-actions"><a href="https://openreview.net/pdf?id=QWbki1SyWm" rel="noopener noreferrer" target="_blank">PDF ↗</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{daniel2026abpielms,
+}</pre></details></div></li></ol></section>
+<section aria-labelledby="workshops-heading" class="pub-group" id="workshops"><div class="group-head"><h3 id="workshops-heading">Workshop papers</h3><span>06 entries</span></div><ol class="pub-list numbered"><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, B. Srinivasan, M. Sigovan, B. Sixou</span> (2026). <a href="https://openreview.net/forum?id=YawuLoRMLz" rel="noopener noreferrer" target="_blank">Residual-Adaptive Infinite-Width RBF-PIELM for Linear PDEs</a>. <span class="citation-venue"><em>NeurIPS 2026 Workshop on Machine Learning and the Physical Sciences (ML4PS)</em>.</span></p><div class="pub-actions"><a href="https://openreview.net/pdf?id=YawuLoRMLz" rel="noopener noreferrer" target="_blank">PDF ↗</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{dwivedi2026residualadaptive,
+  title = {Residual-Adaptive Infinite-Width {RBF}-{PIELM} for Linear {PDE}s},
+  author = {Vikas Dwivedi and Balaji Srinivasan and Monica Sigovan and Bruno Sixou},
+  booktitle = {Machine Learning and the Physical Sciences 2026},
+  year = {2026},
+  url = {https://openreview.net/forum?id=YawuLoRMLz}
+}</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors">A. Daniel, <strong>V. Dwivedi</strong>, B. Srinivasan</span> (2026). <a href="https://openreview.net/pdf?id=QWbki1SyWm" rel="noopener noreferrer" target="_blank">AB-PIELMs: Adaptive-basis physics-informed extreme learning machines for residual-driven domain decomposition</a>. <span class="citation-venue"><em>AI &amp; PDE: ICLR 2026 Workshop on AI and Partial Differential Equations</em>.</span></p><div class="pub-actions"><a href="https://openreview.net/pdf?id=QWbki1SyWm" rel="noopener noreferrer" target="_blank">PDF ↗</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{daniel2026abpielms,
   title = {AB-PIELMs: Adaptive-basis physics-informed extreme learning machines for residual-driven domain decomposition},
   author = {A. Daniel and V. Dwivedi and B. Srinivasan},
   year = {2026},
@@ -344,32 +146,22 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fcbd6;outline-offset:4
   year = {2025},
   booktitle = {Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2025},
   url = {https://ml4physicalsciences.github.io/2025/files/NeurIPS_ML4PS_2025_328.pdf}
-}</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, M. Sigovan, S. Bruno</span> (2025). <a href="https://www.opt-ml.org/papers/2025/paper11.pdf" rel="noopener noreferrer" target="_blank">Curriculum-Learning PIELMs for Hemodynamic Flows</a>. <span class="citation-venue"><em>OPT 2025: Optimization for Machine Learning</em>.</span></p><div class="pub-actions"><a href="https://www.opt-ml.org/papers/2025/paper11.pdf" rel="noopener noreferrer" target="_blank">PDF <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{dwivedi2025curriculumlearning,
+}</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, M. Sigovan, B. Sixou</span> (2025). <a href="https://www.opt-ml.org/papers/2025/paper11.pdf" rel="noopener noreferrer" target="_blank">Curriculum-Learning PIELMs for Hemodynamic Flows</a>. <span class="citation-venue"><em>OPT 2025: Optimization for Machine Learning</em>.</span></p><div class="pub-actions"><a href="https://www.opt-ml.org/papers/2025/paper11.pdf" rel="noopener noreferrer" target="_blank">PDF <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{dwivedi2025curriculumlearning,
   title = {Curriculum-Learning PIELMs for Hemodynamic Flows},
-  author = {V. Dwivedi and M. Sigovan and S. Bruno},
+  author = {V. Dwivedi and M. Sigovan and B. Sixou},
   year = {2025},
   note = {OPT 2025: Optimization for Machine Learning},
   url = {https://www.opt-ml.org/papers/2025/paper11.pdf}
-}</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, M. Sigovan, S. Bruno</span> (2025). <a href="https://www.opt-ml.org/papers/2025/paper150.pdf" rel="noopener noreferrer" target="_blank">Empirical-Bayes XTFC for Inverse Parameter Estimation</a>. <span class="citation-venue"><em>OPT 2025: Optimization for Machine Learning</em>.</span></p><div class="pub-actions"><a href="https://www.opt-ml.org/papers/2025/paper150.pdf" rel="noopener noreferrer" target="_blank">PDF <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{dwivedi2025empiricalbayes,
+}</pre></details></div></li><li class="pub-entry"><p class="citation-line"><span class="citation-authors"><strong>V. Dwivedi</strong>, M. Sigovan, B. Sixou</span> (2025). <a href="https://www.opt-ml.org/papers/2025/paper150.pdf" rel="noopener noreferrer" target="_blank">Empirical-Bayes XTFC for Inverse Parameter Estimation</a>. <span class="citation-venue"><em>OPT 2025: Optimization for Machine Learning</em>.</span></p><div class="pub-actions"><a href="https://www.opt-ml.org/papers/2025/paper150.pdf" rel="noopener noreferrer" target="_blank">PDF <span aria-hidden="true">↗</span></a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{dwivedi2025empiricalbayes,
   title = {Empirical-Bayes XTFC for Inverse Parameter Estimation},
-  author = {V. Dwivedi and M. Sigovan and S. Bruno},
+  author = {V. Dwivedi and M. Sigovan and B. Sixou},
   year = {2025},
   note = {OPT 2025: Optimization for Machine Learning},
   url = {https://www.opt-ml.org/papers/2025/paper150.pdf}
-}</pre></details></div></li></ol>
+}</pre></details></div></li></ol></section>
+<section aria-labelledby="preprints-heading" class="pub-group" id="preprints"><div class="group-head"><h3 id="preprints-heading">Public preprints</h3><span>Not peer reviewed</span></div><div class="preprint"><strong><a href="https://arxiv.org/abs/2610.38644" rel="noopener" target="_blank">CFKS — Continuum-feature kernel solver ↗</a></strong><p>A continuum-feature formulation for linear and nonlinear PDEs. arXiv, 2026.</p></div></section>
 </section>
-<p class="publication-note">For most updated research, see <a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en" rel="noopener" target="_blank">my Google Scholar profile ↗</a>.</p>
-</div>
-<aside aria-label="Profile and publication links" class="sidebar">
-<div class="side-module"><h3>Affiliation</h3><p><strong>CREATIS</strong><br/>Biomedical Imaging Laboratory<br/>INSA Lyon, France</p></div>
-<div class="side-module"><h3>Connect</h3><ul class="side-links"><li><a href="mailto:vikas.dwivedi90@gmail.com">Email <span>↗</span></a></li><li><a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar <span>↗</span></a></li><li><a href="https://www.linkedin.com/in/vikas-dwivedi-795606244/" rel="noopener" target="_blank">LinkedIn <span>↗</span></a></li><li><a href="my_cv.pdf" rel="noopener" target="_blank">Download CV <span>↗</span></a></li></ul></div>
-</aside></div>
-</main>
-<footer class="site-footer"><div class="footer-inner"><div><h3>Dr. Vikas Dwivedi</h3><p>Postdoctoral Researcher<br/>CREATIS · INSA Lyon<br/>Villeurbanne, France</p><img alt="Website visitor counter" class="counter-icon" loading="lazy" src="https://hits.sh/vikas-dwivedi-2022.github.io.svg?style=flat-square&amp;label=Visitors"/></div>
-<div><h3>Contact</h3><p><a href="mailto:vikas.dwivedi90@gmail.com">vikas.dwivedi90@gmail.com</a><br/><a href="https://www.linkedin.com/in/vikas-dwivedi-795606244/" rel="noopener" target="_blank">LinkedIn ↗</a><br/><a href="https://scholar.google.com/citations?user=mRnJPzEAAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar ↗</a></p></div>
-<div><h3>Explore</h3><p><a href="#research-areas">Research</a><br/><a href="#publications">Publications</a><br/><a href="my_cv.pdf" rel="noopener" target="_blank">Curriculum vitae ↗</a></p></div></div>
-<div class="footer-bottom">© <span id="current-year">2026</span> Vikas Dwivedi <span>·</span> CREATIS Biomedical Imaging Laboratory</div></footer>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dr. Vikas Dwivedi", "jobTitle": "Postdoctoral Researcher", "affiliation": {"@type": "Organization", "name": "CREATIS Biomedical Imaging Laboratory, INSA Lyon"}, "email": "mailto:vikas.dwivedi90@gmail.com", "image": "https://vikas-dwivedi-2022.github.io/profile.jpg", "url": "https://vikas-dwivedi-2022.github.io/", "sameAs": ["https://scholar.google.com/citations?user=mRnJPzEAAAAJ&hl=en", "https://www.linkedin.com/in/vikas-dwivedi-795606244/"]}</script>
-<script>document.getElementById('current-year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<section id="awards"><h2>Awards and distinctions</h2><ul><li>Best PhD Thesis in Data Sciences Award, IIT Madras (2021). <a href="https://acr.iitm.ac.in/wp-content/uploads/2022/03/Alumnite-Awards-and-Prizes-Report-2021.pdf#page=9">Award report</a>.</li><li>Graduate Aptitude Test in Engineering (GATE): national rank 325 out of 81,175 candidates (top 0.4%).</li></ul></section>
+</main></div>
+<footer><div class="foot">© <span id="year">2026</span> Vikas Dwivedi</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
